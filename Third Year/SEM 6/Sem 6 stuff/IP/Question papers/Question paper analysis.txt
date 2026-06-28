@@ -1,0 +1,84 @@
+Module 1 - Image Fundamentals:
+
+Q1 A: List and explain four types of distance measures. (May 2024)
+
+Q1 B: List and define different types of Fidelity Criterion. (May 2024)
+
+Q1 E: List properties of Haar Transform. Apply it. (May 2024)
+
+Q2 A: For 5x5 image compute De, D4, D8, Dm distances. (May 2023)
+
+Q2 B: Explain image sampling and quantization. (Dec 2022)
+
+Q5 A: Calculate D4, D8, Dm distance. (Dec 2022)
+
+Module 2 - Image Enhancement:
+
+Q2 A: Equalize the given histogram. (May 2024)
+
+Q2 B: Explain point processing techniques. (May 2024)
+
+Q3 A: Classify point processing techniques & apply clipping. (May 2024)
+
+Q3 B: Apply Huffman coding (Histogram related). (May 2024)
+
+Q2 B: Contrast stretching in detail. (May 2023)
+
+Q3 A: Explain filtering in the spatial domain. (May 2023)
+
+Q3 B: Equalize histogram & plot new. (May 2023)
+
+Q2 A: Equalize histogram. (Dec 2022)
+
+Module 3 - Image Transformation:
+
+Q4 A: Arithmetic coding & compression. (May 2024)
+
+Q4 B: Discrete Cosine Transform properties & apply. (May 2024)
+
+Q4 B: Compute Hadamard transform. (May 2023)
+
+Q5 B: Discrete Fourier transform & applications. (Dec 2022)
+
+Module 4 - Image Compression:
+
+Q3 B: Apply Huffman coding (May 2024)
+
+Q4 A: Arithmetic Coding (May 2024)
+
+Q5 A: IGS code & RMS error (May 2023)
+
+Q5 B: Lossless predictive coding. (May 2023)
+
+Q4 A: Huffman coding technique & compression ratio. (Dec 2022)
+
+Module 5 - Image Segmentation and Representation:
+
+Q2 B: Hough transform process. (May 2024)
+
+Q5 B: Chain Codes and Shape Number. (May 2024)
+
+Q6 A: Boundary extraction process. (May 2024)
+
+Q6 B: Chain codes and Shape number. (May 2023)
+
+Q6 B: Hit-or-Miss Transform. (May 2023)
+
+Q6 B: Graph Theoretic Technique. (May 2023)
+
+Q2 B: Region based image segmentation. (Dec 2022)
+
+Q6 A: Hough transform. (Dec 2022)
+
+Module 6 - Morphological Image Processing:
+
+Q5 A: Apply dilation and erosion. (May 2024)
+
+Q6 A: Boundary extraction. (May 2024)
+
+Q3 B: Erosion and dilation. (May 2023)
+
+Q6 B: Hit-or-Miss Transform. (May 2023)
+
+Q3 B: Erosion and dilation. (Dec 2022)
+

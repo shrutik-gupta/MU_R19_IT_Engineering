@@ -1,0 +1,37 @@
+PCPF ALL:
+https://docs.google.com/document/d/1HrPzwPkxRvOLRYsvx46NDKWCqzv449DbuGonm4_mkj0/edit?usp=sharing
+
+HASKELL:
+https://learnyouahaskell.github.io/chapters.html
+
+LAB CODES:
+https://github.com/meetalik8/pcpf
+
+Altaf:
+https://github.com/Altafalam3/DSA
+https://github.com/Altafalam3/CPPL-LAB
+https://github.com/Altafalam3/Java-Lab
+https://github.com/Altafalam3/SQL-LAB
+
+Anas:
+Sem 3 Labs
+https://github.com/anxkhn/sem3-labs
+Sem 3 Papers (2021, please refer 2022 and KT/diploma papers too.)
+https://github.com/anxkhn/sem3-mu-papers
+
+PCPF Notes
+https://github.com/anxkhn/pcpf-notes/
+PCPF Resources
+https://github.com/anxkhn/pcpf-resources
+
+SQL Basics
+https://github.com/anxkhn/SQLBasics
+SQL Labs
+https://github.com/anxkhn/SQL-Lab-EndSem 
+
+Shagun:
+https://github.com/shagun6093/PCPF_SEM3
+https://github.com/shagun6093/END_SEM_NOTESS (this is important)
+https://github.com/shagun6093/DSA-PRACTICAL
+https://github.com/shagun6093/JAVA-PRACTICAL
+https://github.com/shagun6093/DBMS-Practical 

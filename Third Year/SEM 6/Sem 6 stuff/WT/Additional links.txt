@@ -1,0 +1,19 @@
+WT QB PT2
+
+1) Explain the architecture of working of IEEE802.16
+2) Explain the architecture/protocol architecture of IEEE 802.11
+3) With a neat diagram, explain the Bluetooth protocol stack 
+4) Write a short note on ZigBee
+5) List the challenges of wireless sensor networks 
+6) Explain the architecture of the Cisco unified wireless network
+                           Or 
+7) Outline the method that supports mobility in the Cisco unified wireless network 
+                           Or
+8) how security is implemented in the Cisco unified wireless network 
+9) Explain how privacy and message integrity is obtained using WEP
+10) security in UMTS
+
+https://www.geeksforgeeks.org/wireless-sensor-network-wsn/
+
+👆 Challenges in WSN
+Cisco unified wireless network 👆

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Arima", system-ui;
+}
+
+.outer-container{
+    width: 900px;
+    height: 600px;
+    background-color: rgb(255, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.inner-container{
+    width: 200px;
+    height: 200px;
+    background-color: hsl(120, 100%, 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.in{
+    width: 40px;
+    height: 40px;
+    background-color: #000000;
+    transition: all 0.5s ease 1s;
+
+}
+
+.in:hover{
+    transform: rotate(45deg);
+    animation: move 3s infinite 2s alternate; 
+}
+
+
+@keyframes move{
+    0%{
+        transform : translateX(0px);
+    }
+    100%{
+        transform : translateX(50px);
+    }
+}

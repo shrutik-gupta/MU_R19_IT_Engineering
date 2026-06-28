@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+body {
+    font-family: "Oswald", sans-serif;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Dark background for the whole page */
+    color: #e0e0e0; /* Light text color for readability */
+}
+
+#moon {
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #bb86fc; /* Light purple color for links */
+}
+
+header {
+    background-color: #1f1f1f; /* Slightly lighter dark background for the header */
+    color: #e0e0e0;
+    text-align: center;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+}
+
+.left-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.left-nav img {
+    display: inline-block;
+    animation: bounce 2s infinite;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    font-size: 20px;
+    z-index: 10;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    transition: all 0.3s ease;
+    color: #bb86fc; /* Link color in navigation */
+}
+
+.right-nav ul li a {
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: #ff4081; /* Pink color for link hover */
+    transform: rotate(5deg);
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+h2 {
+    border-bottom: 2px solid #bb86fc; /* Light purple color for borders */
+    padding-bottom: 5px;
+    font-size: 1.6em;
+    color: #e0e0e0; /* Light text color for headings */
+}
+
+.products, .featured-products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.product {
+    background-color: #1e1e1e; /* Dark background for product cards */
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.product:hover {
+    transform: scale(1.02);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    margin: 10px 0;
+    color: #e0e0e0; /* Light text color for product titles */
+}
+
+.product p {
+    color: #bb86fc; /* Light purple color for product price */
+    font-weight: bold;
+}
+
+.product button {
+    background-color: #333; /* Dark button background */
+    color: #e0e0e0; /* Light button text color */
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.product button:hover {
+    background-color: #555;
+}
+
+#pricelist {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#pricelist h2 {
+    border-bottom: 2px solid #bb86fc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+#price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#price-table th,
+#price-table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+}
+
+#price-table th {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+}
+
+#price-table tr:nth-child(even) {
+    background-color: #121212; /* Darker background for even rows */
+}
+
+#price-table tr:hover {
+    background-color: #333; /* Slightly lighter dark color for row hover */
+}
+
+#price-table td {
+    vertical-align: top;
+}
+
+.reviews, .subscribe {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.review {
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+#contact-form {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#contact-form h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #bb86fc;
+    padding-bottom: 10px;
+    color: #e0e0e0;
+}
+
+#contact-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #121212; /* Dark input background */
+    color: #e0e0e0; /* Light text color for inputs */
+}
+
+#contact-form textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+
+#contact-form button {
+    background-color: #333;
+    color: #e0e0e0;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contact-form button:hover {
+    background-color: #555;
+}
+
+footer {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* utility classes */
+
+.invert {
+    filter: invert();
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
